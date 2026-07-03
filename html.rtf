@@ -1,0 +1,190 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2865
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="id">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>Happy Birthday Sayang! \uc0\u10084 \u65039 </title>\
+    <style>\
+        * \{\
+            box-sizing: border-box;\
+            margin: 0;\
+            padding: 0;\
+        \}\
+\
+        body \{\
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1);\
+            min-height: 100vh;\
+            display: flex;\
+            justify-content: center;\
+            align-items: center;\
+            overflow: hidden;\
+            position: relative;\
+        \}\
+\
+        /* Card Style */\
+        .card \{\
+            background: rgba(255, 255, 255, 0.85);\
+            backdrop-filter: blur(10px);\
+            padding: 30px;\
+            border-radius: 20px;\
+            box-shadow: 0 10px 30px rgba(229, 9, 20, 0.1);\
+            text-align: center;\
+            max-width: 400px;\
+            width: 90%;\
+            z-index: 10;\
+            animation: fadeIn 1.5s ease-in-out;\
+        \}\
+\
+        .avatar \{\
+            font-size: 50px;\
+            animation: pulse 2s infinite;\
+        \}\
+\
+        h1 \{\
+            color: #ff477e;\
+            font-size: 24px;\
+            margin: 15px 0;\
+        \}\
+\
+        p \{\
+            color: #4a4a4a;\
+            font-size: 16px;\
+            line-height: 1.6;\
+            margin-bottom: 20px;\
+        \}\
+\
+        /* Button Style */\
+        .btn \{\
+            background-color: #ff477e;\
+            color: white;\
+            border: none;\
+            padding: 12px 24px;\
+            font-size: 16px;\
+            font-weight: bold;\
+            border-radius: 25px;\
+            cursor: pointer;\
+            transition: transform 0.2s, background-color 0.2s;\
+            box-shadow: 0 5px 15px rgba(255, 71, 126, 0.4);\
+        \}\
+\
+        .btn:hover \{\
+            background-color: #ff0a54;\
+            transform: scale(1.05);\
+        \}\
+\
+        .btn:active \{\
+            transform: scale(0.95);\
+        \}\
+\
+        /* Hidden Message */\
+        .secret-message \{\
+            display: none;\
+            margin-top: 20px;\
+            padding: 15px;\
+            background: #fff0f3;\
+            border-left: 5px solid #ff477e;\
+            border-radius: 5px;\
+            font-style: italic;\
+            animation: slideDown 0.5s ease-out forwards;\
+        \}\
+\
+        /* Animations */\
+        @keyframes fadeIn \{\
+            from \{ opacity: 0; transform: translateY(20px); \}\
+            to \{ opacity: 1; transform: translateY(0); \}\
+        \}\
+\
+        @keyframes pulse \{\
+            0% \{ transform: scale(1); \}\
+            50% \{ transform: scale(1.1); \}\
+            100% \{ transform: scale(1); \}\
+        \}\
+\
+        @keyframes slideDown \{\
+            from \{ opacity: 0; transform: translateY(-10px); \}\
+            to \{ opacity: 1; transform: translateY(0); \}\
+        \}\
+\
+        /* Heart Rain */\
+        .heart \{\
+            position: absolute;\
+            color: #ff7096;\
+            font-size: 20px;\
+            position: absolute;\
+            top: -20px;\
+            pointer-events: none;\
+            animation: fall linear forwards;\
+        \}\
+\
+        @keyframes fall \{\
+            to \{\
+                transform: translateY(105vh) rotate(360deg);\
+            \}\
+        \}\
+    </style>\
+</head>\
+<body>\
+\
+    <div class="card">\
+        <div class="avatar">\uc0\u55356 \u57218 \u10084 \u65039 \u10024 </div>\
+        <!-- Ganti "Sayang ku nadyaaa\'94 -->\
+        <h1>Happy Birthday, Sayang!</h1> \
+        \
+        <p>\
+            Selamat ulang tahun ya! Terima kasih sudah hadir dan jadi salah satu bagian paling indah di hidupku. Semoga di usia yang baru ini kamu selalu diberikan kebahagiaan, kesehatan, dan semua impianmu bisa tercapai. I'm so proud of you!\
+        </p>\
+\
+        <button class="btn" onclick="tampilkanPesan()">Klik di Sini Dong</button>\
+\
+        <!-- Pesan rahasia yang muncul setelah tombol diklik -->\
+        <div id="secretMessage" class="secret-message">\
+            "I love you hari ini, besok, dan seterusnya. Ditunggu traktorannya ya! \uc0\u55357 \u56470 "\
+        </div>\
+    </div>\
+\
+    <script>\
+        // Fungsi untuk memunculkan pesan rahasia\
+        function tampilkanPesan() \{\
+            const pesan = document.getElementById('secretMessage');\
+            pesan.style.display = 'block';\
+            \
+            // Efek ledakan hati saat tombol diklik\
+            for (let i = 0; i < 15; i++) \{\
+                createHeart();\
+            \}\
+        \}\
+\
+        // Fungsi membuat animasi hati jatuh\
+        function createHeart() \{\
+            const heart = document.createElement('div');\
+            heart.classList.add('heart');\
+            heart.innerHTML = '\uc0\u10084 \u65039 ';\
+            \
+            // Mengatur posisi acak dan kecepatan jatuh\
+            heart.style.left = Math.random() * 100 + 'vw';\
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';\
+            heart.style.opacity = Math.random();\
+            heart.style.fontSize = Math.random() * 15 + 15 + 'px';\
+\
+            document.body.appendChild(heart);\
+\
+            // Hapus elemen hati setelah animasi selesai agar tidak memberatkan browser\
+            setTimeout(() => \{\
+                heart.remove();\
+            \}, 5000);\
+        \}\
+\
+        // Membuat hujan hati otomatis setiap 400ms\
+        setInterval(createHeart, 400);\
+    </script>\
+\
+</body>\
+</html>}
